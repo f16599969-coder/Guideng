@@ -1,0 +1,36 @@
+/* The Latin labels need less tracking and more room for full words. */
+#journal header button,
+#folio :is(.ledger li > span, .logLead, .catalog small, .routeTable small),
+#watchPage .signalTable > div { letter-spacing: .025em }
+#folio h3 { letter-spacing: .018em; line-height: 1.17; text-wrap: balance }
+#folio p { line-height: 1.47; letter-spacing: .01em }
+#folio :is(#logMemo, .scrawl) { line-height: 1.33; letter-spacing: .009em; font-style: italic; font-size: 1.06em }
+#folio #logMemo { text-indent: 0 }
+#folio .logStamp { font: bold .78em/1.1 Georgia, serif; text-align: center; top: -2.95em; padding: .52em }
+#folio .ledger li { line-height: 1.36; gap: .67em }
+#folio .clues li > span { min-width: 3.45em; font-size: .95em }
+#watchPage .routeTable button { white-space: normal }
+#watchPage .routeTable small { flex-basis: 100%; text-align: right }
+#watchPage .callLine { flex-wrap: wrap; gap: .4em }
+#lanes button { letter-spacing: 0; white-space: normal; overflow-wrap: anywhere; line-height: 1.2 }
+#laneNotes { letter-spacing: 0; line-height: 1.42; font-size: 1em }
+#guideTitle { letter-spacing: .018em; line-height: 1.16 }
+#guideNote { letter-spacing: .009em; line-height: 1.32 }
+#directive { white-space: normal; width: max-content; max-width: 56vw; text-wrap: balance }
+#pilotHud.safe #directive { max-width: 45vw }
+
+@media (max-width: 740px) {
+  #journal header, #journal #bookTabs { padding-inline: 0; gap: 2px }
+  #journal header button { min-width: 0; padding-inline: .3em; font-size: clamp(10px, 2.96vw, 13px); letter-spacing: 0 }
+  #journal header #shutBook { min-width: 3.24em }
+  #bookTabs button { flex: 1 0 auto }
+  #lanes button { font-size: .92em }
+  #guideTitle { font-size: clamp(15px, 3.75vw, 20px) }
+}
+@media (max-aspect-ratio: 1/1) {
+  #directive, #pilotHud.safe #directive { max-width: 84vw }
+  #pilotHud.safe #directive,
+  #pilotHud:has(#ack:not([hidden])) #directive {
+    bottom: max(13vh, calc(74px + env(safe-area-inset-bottom)));
+  }
+}

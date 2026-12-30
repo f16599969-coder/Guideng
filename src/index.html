@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="zh-Hans"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="theme-color" content="#11191b"><title>归灯 · 雾岬港</title>
+<link rel="icon" href="data:,"><style>/*STYLE*/</style>
+</head><body data-mode="boot">
+<canvas id="sea" aria-label="雾岬港航路仪"></canvas>
+<div id="vignette"></div>
+<main id="title">
+  <div class="overline"><i></i> 雾 岬 港　／　壹 玖 叁 陆</div>
+  <h1>归灯</h1>
+  <div class="en">THE LAST FERRY</div>
+  <div class="rule"><i></i><b>✦</b><i></i></div>
+  <p id="prologue">大雾封港，灯塔熄灭。<br>还有一艘渡船，没能回来。</p>
+  <div class="entry"><button id="play">接过夜班</button><button class="plain" id="daily">每日航次</button></div>
+  <span id="saveLabel"></span><button hidden class="plain" id="bonus">潮汐照相簿</button><button hidden class="plain" id="night">✦　北光夜航</button>
+</main>
+<aside id="hud">
+ <div class="overline" id="chapter"></div>
+ <h2 id="task"></h2>
+ <p id="detail"></p>
+ <div id="code"></div>
+ <div id="note"></div>
+ <div id="gauge"><i></i></div>
+ <p id="status"></p>
+ <div id="assist"><button id="book" title="打开值班簿　B" aria-haspopup="dialog">值班簿</button><button id="hint">提示</button><button id="center">归位</button></div>
+</aside>
+<section id="pilotHud" aria-label="探照灯">
+ <div id="binnacle"><div class="overline" id="sector">雾岬港　 /　 外海引航</div>
+ <div class="path"><i id="runway"></i><b id="gate0"></b><b id="gate1"></b><b id="gate2"></b></div></div>
+ <div id="directive"><h2 id="guideTitle"></h2><p id="guideNote"></p><span id="lampDots"></span></div>
+ <button id="guideHint">提示</button>
+ <button id="photograph" aria-label="拍下归航照"><svg role="presentation" viewBox="0 0 30 24"><path d="M3 6h6l2-4h8l2 4h6v15H3Z"/><circle cx="15" cy="13.1" r="5"/><path d="M22 9h2"/></svg><span>拍下归航</span></button>
+ <button id="ack" hidden aria-label="应灯，点按或按空格键"><span id="echoCount"></span><i id="echoTime"></i></button>
+ <button id="replyHome" hidden>向船回灯</button>
+ <div id="finder" hidden><svg viewBox="-34 -34 68 68" fill="none" aria-hidden="true"><circle r="23.5" stroke-width="1" opacity=".63"/><circle r="27.5" opacity=".27"/><path d="M0-33V-20M0 20V33M-33 0H-20M20 0H33" stroke-width="1.4"/><circle id="focusArc" r="27.5" stroke-width="2.6" pathLength="100" stroke-dasharray="100" stroke-dashoffset="100" transform="rotate(-90)"/></svg></div>
+ <div id="helpSight" hidden></div>
+</section>
+<div id="haulMeter" hidden><small>松 弛</small><div><i></i></div><small>过 载</small></div>
+<div id="passage" hidden><div><i></i><span id="passageText">确认引航水道</span><b></b></div></div>
+<nav>
+ <button id="sound" aria-label="声音">声音 开</button>
+ <button id="menu" aria-label="暂停">暂停</button>
+ <button id="options" aria-label="设置">设置</button>
+</nav>
+<div id="keys"></div>
+<div id="toast" role="status"></div>
+<section id="end">
+ <div class="overline" id="dateStamp">零点十七分　／　靠岸</div>
+ <h2 id="landfall">灯亮了。</h2>
+ <p>白鹭号回电<br>「船员六人，旅客四十三人。全员平安。」</p>
+ <div id="summary"></div>
+ <div id="endNav"><button id="openLetter" aria-haspopup="dialog">拆开回信</button><button id="fieldTrip"><svg viewBox="0 0 28 22" width="22" height="17" aria-hidden="true" stroke="currentColor" fill="none" stroke-width="1.4"><path d="M1 5h6l2-3h10l2 3h6v15H1Z"/><circle cx="14" cy="12" r="5"/><path d="M21 8h3"/></svg>潮汐照相簿</button><button id="after" class="plain">留在港口</button></div>
+ <button id="again" class="plain">再值一夜</button><button id="nightWatch" class="plain">✦　北光夜航</button>
+</section>
+<dialog id="northern" aria-labelledby="winterLabel">
+ <header><span class="overline">雾 岬 港　/　冬 季 邮 航</span><h2 id="winterLabel">北光夜航</h2><button id="closeNorthern" class="plain">返回</button></header>
+ <p>从灯塔直接接船。红标转绿，按闪数点「应灯」或敲空格，再照回船舱。出礁门后，记得向船回灯。</p>
+ <div id="iceRoads"></div>
+ <button id="viewStars" aria-haspopup="dialog"><i>✧</i><b>星迹册</b><span id="starCount">0 / 3</span><em>三道应灯，再回灯拍照</em></button>
+ <div id="medalRules"><span>✦ 准点靠岸</span><span>✦ 三次应灯并回灯</span><span>✦ 无提示、助力或失误</span></div>
+ <small id="iceNote"></small>
+</dialog>
+<dialog id="sailAgain" aria-labelledby="askIce">
+ <h2 id="askIce">再航</h2><p>这一航的回信、海图和归航照会更换。星迹册和最高纪录保留。</p>
+ <div><button id="waitIce">留下</button><button id="startIce" class="plain">确认再航</button></div>
+</dialog>
+<dialog id="skyBook" aria-labelledby="skyTitle">
+ <header><h2 id="skyTitle">星迹册</h2><span id="skyIndex"></span><button id="skyClose">收好</button></header>
+ <div id="skyFrame"><img id="glassStar" hidden alt="落星与白鹭号"><div id="skyTip" hidden><b>✧</b><h3>等一颗落星</h3><p>在北光夜航中，按三处航标的闪数依次应灯。<br>出礁门后亲自回灯，等快门亮起，拍下星迹。</p><small>三条水道各留一张，合印「三海同星」。</small></div></div>
+ <div id="skyLower"><div id="skyTabs"></div><button id="saveStar" hidden>保存照片</button></div>
+ <small id="skySeal"></small>
+</dialog>
+<!--CONTACTS-->
+<dialog id="archive" aria-label="白鹭号归航纪念">
+ <header>
+  <div id="archiveTabs" role="tablist"><button role="tab" data-side="0">回　信</button><button role="tab" data-side="1">归航照</button><button role="tab" data-side="2">海　图</button></div>
+  <button id="fold">收好</button>
+ </header>
+ <div id="souvenir">
+  <section id="verso">
+   <div class="posthead"><span>海 上 邮 局</span><i></i><span>雾 岬 港</span></div>
+   <div id="postLetter">
+    <h3>哥，</h3>
+    <p>船长数了两遍。船员六个，旅客四十三个，一个都不少。</p>
+    <p id="family">他说，四十九个人，到家了。</p>
+    <p>我望着塔上还亮着的灯，心想，他数漏了一个。</p>
+    <p>汤还在灶上。等你回来。</p>
+    <div class="signed">小满</div>
+   </div>
+   <div id="postAddress">
+    <div id="postage"><img id="postPrint" alt=""><span>海 邮　贰 分</span></div>
+    <div class="rubber"><b>雾 岬 港</b><span>00 · 17</span><b>拾 柒 号</b></div>
+    <div id="address">十七号灯塔<br>今夜值班的守灯人　收</div>
+    <div id="endorse">白鹭号　随船交付</div>
+   </div>
+  </section>
+  <section id="recto" hidden>
+   <img id="memory" alt="本次归航照">
+   <div id="memoryCaption"><span>雾 岬 港　　·　　白 鹭 号</span><span id="printCode"></span></div>
+  </section>
+  <section id="plotted" hidden><canvas id="actChart" width="1640" height="1148" aria-label="航线和三次引航标记"></canvas></section>
+ </div>
+ <footer><div id="postalNote"></div><button id="keepPrint">保存照片</button></footer>
+</dialog>
+<dialog id="routePlan" aria-labelledby="laneTitle">
+ <div class="pilotSheet">
+  <canvas id="fairway" width="873" height="910" aria-label="东岛至雾岬港的三条引航线"></canvas>
+  <section>
+    <header><small>雾 岬 港　／　航 路 签</small><h2 id="laneTitle">选定入港水道</h2>
+    <div id="laneDepth"></div></header>
+    <div id="lanes">
+     <button data-lane="-1"><b>鲸背湾</b><span></span></button>
+     <button data-lane="0"><b>中水道</b><span></span></button>
+     <button data-lane="1"><b>青磷滩</b><span></span></button>
+    </div>
+    <p id="laneNotes"></p>
+    <footer><button id="cancelLane" class="plain">返回</button><button id="pickLane">依此航行</button></footer>
+  </section>
+ </div>
+</dialog>
+<dialog id="journal" aria-label="雾岬港航标值班簿">
+ <header><div id="bookTabs" role="tablist" aria-label="值班簿目录"></div><button id="shutBook">合上</button></header>
+ <div id="folio">
+   <section id="pageLeft">
+    <div class="folioHead"><span>雾岬港航标所</span><b>✦</b><span>一九三六年</span></div>
+    <h3 id="logHead"></h3>
+    <div id="logTime"></div>
+    <img id="dayprint" alt="雾岬港旧版画">
+    <p id="logNote"></p>
+    <p id="logMemo"></p>
+   </section>
+   <section id="pageRight">
+    <div class="folioHead"><span>航 标 值 班 簿</span><b>✦</b><span id="folioNo"></span></div>
+    <h3 id="leafHead"></h3>
+    <div id="watchPage"></div>
+   </section>
+ </div>
+</dialog>
+<dialog id="about" aria-label="制作致谢与许可">
+ <header><h3>制作致谢</h3><button id="closeAbout">返回</button></header>
+ <pre id="creditText" tabindex="0"><!--NOTICE--></pre>
+</dialog>
+<dialog id="pause" aria-labelledby="manualHeading">
+ <button class="plain" id="credits">制作致谢</button>
+ <div class="overline">雾岬港　·　值班室</div>
+ <h2 id="manualHeading" tabindex="-1" autofocus>值班手册</h2>
+ <p id="manual">拖动空白处环看，滚轮或双指缩放。点击「归位」对正机关。进度自动保存在此设备。</p>
+ <div class="row"><label for="quality">画面</label><select id="quality"><option value="auto">自动</option><option value="lite">轻量</option><option value="fine">精细</option><option value="max">超清</option></select></div>
+ <div class="row"><label for="theme">原创配乐</label><input type="checkbox" id="theme"></div>
+ <div class="row"><label for="gentle">减少镜头移动</label><input type="checkbox" id="gentle"></div>
+ <div class="row"><label for="clutch">收缆辅助 · 自动卸力</label><input type="checkbox" id="clutch"></div>
+ <div id="settingsActions"><button id="resume">返回</button><button id="home" class="plain">回到标题</button><button class="plain" id="restart">重新开始</button></div>
+ <div id="warning" hidden><span id="resetText">重新开始会重置当前航程。</span><button id="confirm">确认重置</button><button id="cancelReset" class="plain">取消</button></div>
+</dialog>
+<div id="boot" role="status" aria-live="polite"><div>
+<svg viewBox="0 0 240 108" width="240" height="108" fill="none" stroke="currentColor" stroke-linejoin="round" aria-hidden="true">
+ <path opacity=".38" d="M62 87a60 60 0 1 1 116 0M72 90a51 51 0 1 1 96 0" stroke-width=".65"/>
+ <g stroke-width=".8"><path d="M120 11v7m-14 8 14-8 14 8h-28zm6 0v14h16V26m-21 14h26v3h-26zM111 43l-6 40h30l-6-40zM101 83v4h38v-4zM116 26v14m8-14v14m-7 43v-9a3 3 0 0 1 6 0v9M110 49l21 8 1 6-23-9M108 61l25 9 1 5-27-9"/>
+ <path class="watchFlash" d="m117 31-98 5v4l98-6m6-3 98 5v4l-98-6Z" fill="currentColor" stroke="none"/>
+ <circle cx="120" cy="33" r="2.48" fill="currentColor"/>
+ <path d="M55 88h23l4-3 4 2 11-6 4 4m38 0 3-4 11 6 4-2 4 3h24M72 91h64m3 0h21m-56 4h29m-16 4h6"/>
+ </g>
+</svg><b>归 灯</b><span id="loading">正在装配航路仪</span><i></i><button hidden id="retry" onclick="location.reload()">重新加载</button></div></div>
+<script>/*GAME*/</script></body></html>

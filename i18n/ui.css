@@ -1,0 +1,163 @@
+/* Loaded after the two scene stylesheets in English builds only. */
+:root{
+  --book:Georgia,"Times New Roman",serif;
+  --brush:"Palatino Linotype","Book Antiqua",Palatino,Georgia,serif;
+  --hand:"Iowan Old Style",Georgia,"Times New Roman",serif;
+  --san:system-ui,-apple-system,"Segoe UI",sans-serif;
+}
+button,select,p,dialog p,#hud p,nav button,#hud #assist button,#journal button,
+#folio p,#folio .caption,#folio :is(#logMemo,.scrawl),#archive button,
+#plateCam button,#negative button,#skyBook button,#guideNote{letter-spacing:.012em}
+h2,#folio h3,#rack h2,#northern h2,#skyBook h2,#skyTip h3,.pilotSheet h2{letter-spacing:.01em}
+.overline,#northern .overline,.folioHead,.pilotSheet small,#rack header small,.posthead{
+  text-transform:uppercase;letter-spacing:.1em
+}
+#title h1,#boot b{letter-spacing:-.04em;line-height:1.14}
+#title h1{
+  font-size:clamp(34px,min(5.38vw,12.5vh),142px);margin:.24em 0 .04em -.034em;
+  white-space:nowrap;text-shadow:0 .025em .19em #070e13d1,0 .012em .02em #080b0c
+}
+#boot b{font-size:min(3.25em,11vw)}
+#title .overline{font-size:max(11px,.79em);letter-spacing:.19em}
+#title .rule{width:17em;margin-block:1.25em}
+#title #prologue{font-size:clamp(16px,1.29vw,27px);line-height:1.58}
+#title .entry{font-size:1.1em;white-space:nowrap}
+#title :is(#bonus,#night),#end :is(#again,#nightWatch){font-size:max(13px,.97em)}
+#saveLabel:empty{margin-top:0}
+#pause #settingsActions{gap:.6em}
+#pause #settingsActions button{white-space:nowrap;padding-inline:1em}
+#warning span{display:block}
+#pause #manual{line-height:1.56}
+#end h2{font-size:2.7em}
+#end p{font-size:1.13em;line-height:1.6}
+#end #summary{line-height:1.63}
+#hud h2{font-size:1.78em;line-height:1.15}
+#hud #note,#folio .scrawl,#folio #logMemo,#postLetter,#postLetter p,#postLetter .signed,#address{font-style:italic}
+#hud #note{white-space:normal;line-height:1.28}
+#hud #chapter,#binnacle #sector{letter-spacing:.08em}
+#hud #assist{gap:.38em}
+#hud #assist button{padding-inline:.71em}
+#keys{max-width:96vw}
+#keys button{min-width:0}
+#toast,body:has(#haulMeter:not([hidden])) #toast{width:max-content;white-space:normal;text-align:center}
+#folio :is(.logLead,.ink,.ledger span,.catalog small),#watchPage .signalTable>div{letter-spacing:.014em}
+#folio h3{line-height:1.18;text-wrap:balance}
+#folio :is(#logMemo,.scrawl){font-size:1.09em}
+#journal header button{letter-spacing:.025em;padding-inline:.95em}
+#postLetter p{text-indent:0;margin:.57em 0;line-height:1.45;font-size:1.196em;letter-spacing:0}
+#postLetter .signed{letter-spacing:.01em;font-size:1.45em}
+#postage{right:.26em}
+#postage span{letter-spacing:0;white-space:nowrap}
+.rubber b{font-size:.76em;text-align:center;max-width:82%;text-transform:uppercase;letter-spacing:.03em}
+#address{letter-spacing:.007em}
+#lanes button{font-size:clamp(12px,.95em,16px);line-height:1.23;padding-inline:.16em}
+#lanes button b{display:flex;justify-content:center;align-items:center;min-height:2.46em}
+#laneNotes{line-height:1.5}
+#northern p{line-height:1.52}
+#northern #iceRoads [data-ice]{grid-template-columns:1.6fr 1fr 1fr auto;letter-spacing:0}
+#iceRoads small{letter-spacing:0}
+#iceRoads em{font-size:.93em}
+#viewStars b,#viewStars span{letter-spacing:.035em}
+#skyTip p{line-height:1.5}
+#skyTip small{display:block;margin-top:.53em}
+#skyTip :is(p,small){text-wrap:balance}
+#plateCam #expose span{letter-spacing:0;font-size:.9em}
+@media(orientation:portrait){
+  #title{max-width:90vw}
+  #title h1{font-size:min(12vw,8.75vh);margin-top:.29em}
+  #title .overline{font-size:clamp(10px,2.7vw,13px);letter-spacing:.134em}
+  #title #prologue{font-size:clamp(15px,4.2vw,24px);line-height:1.47}
+  #title .entry{gap:.41em;font-size:clamp(13px,3.56vw,18px)}
+  #title .entry button{padding-inline:1.01em}
+  #title #daily{padding-inline:.63em}
+  #hud #task{max-width:50vw;font-size:clamp(16px,4.1vw,23px);margin:.31em 0}
+  #hud #chapter{font-size:10px;letter-spacing:.01em}
+  #hud #assist{top:calc(var(--safeTop) + 39px);width:auto}
+  #hud #assist button{padding-inline:.4em}
+  #end h2{font-size:2.1em}
+  #end #endNav button{padding-inline:.74em}
+  #end #fieldTrip svg{display:none}
+  #end #summary{max-width:87vw}
+  #journal header button{padding-inline:.26em;min-width:0}
+  #journal header #shutBook{min-width:auto;padding-inline:.52em}
+  #bookTabs{min-width:0}
+  #bookTabs button{white-space:normal}
+  #northern #iceRoads [data-ice]{padding-inline:.49em;gap:.31em;font-size:.95em}
+  #northern .overline{font-size:.69em}
+  #northern h2{font-size:1.85em}
+  #medalRules span{white-space:nowrap}
+  #viewStars em{white-space:normal;line-height:1.3;text-align:right}
+  #postLetter .signed{margin:.36em .55em .24em 0}
+  #address{font-size:1.07em}
+}
+@media(max-width:525px){
+  #northern #iceRoads [data-ice]{grid-template-columns:minmax(0,1.45fr) 1fr auto}
+  #northern #iceRoads [data-ice] span:nth-child(2){display:none}
+  #northern #iceRoads [data-ice] span:first-child small:first-of-type{display:none}
+  #northern #iceRoads [data-ice] small.iceTime{display:block}
+  #northern #iceRoads [data-ice] b{font-size:1em;white-space:normal}
+  #iceRoads small{font-size:.79em}
+  #iceRoads>div{gap:.31em}
+  #iceRoads .readLane{padding-inline:.51em;font-size:.92em}
+  #pause #settingsActions button{padding-inline:.63em}
+  #archive button{padding-inline:.86em}
+  #negative #proofActions button{padding-inline:.62em}
+  #keys button{padding-inline:.73em}
+}
+@media(orientation:portrait) and (max-width:369px){
+  #title .entry{gap:0}
+  #hud #assist button{font-size:11px;padding-inline:.32em}
+  #hud #task{max-width:42vw}
+  #journal header button{font-size:11px}
+  #lanes button{font-size:11px}
+  #pause #settingsActions button{padding-inline:.49em}
+  #northern{padding-inline:.98em}
+}
+@media(orientation:landscape) and (max-height:615px){
+  #title #prologue{font-size:clamp(14px,3.94vh,17px);line-height:1.44}
+  #title .entry{font-size:1.02em;gap:.15em}
+  #title .entry button{padding-inline:1.1em}
+  #hud #task{font-size:1.48em}
+  #hud #assist button{padding-inline:.42em}
+  #end h2{font-size:2.03em;margin:.33em 0}
+  #end #summary{line-height:1.47;margin:.63em 0}
+  #end p{line-height:1.41;font-size:1.05em}
+  #postLetter p{font-size:1.1em;line-height:1.34;margin:.34em 0}
+  #postLetter .signed{font-size:1.31em;margin-top:.71em}
+  #northern #iceRoads [data-ice]{padding-block:.31em}
+  #northern #iceRoads [data-ice] small{margin:.16em 0 0;display:block}
+  #northern #iceRoads [data-ice] .iceTime,#northern #iceRoads [data-ice] span:nth-child(2) small{display:none}
+  #northern #iceNote{margin-top:.33em}
+}
+@media(orientation:landscape) and (max-height:425px){
+  #title h1{margin-block:.18em .11em}
+  #title #prologue{margin-top:.615em}
+  #pause #manual{line-height:1.43}
+  #northern{padding-block:.81em}
+  #northern p{font-size:12px;line-height:1.35}
+  #northern #iceRoads{margin-block:.52em;gap:.32em}
+  #northern #iceNote{line-height:1.34}
+  #end #endNav{margin-top:.7em}
+  #postLetter p{font-size:1.13em}
+}
+@media(orientation:landscape){
+  /* Retain text contrast where the longer English title crosses the chart. */
+  body[data-mode=title] #vignette{
+    background:radial-gradient(ellipse 30vw 42vh at 28% 44%,#0c121680,#0c12163a 52%,transparent 91%),
+      linear-gradient(90deg,#050b0dcf,#050b0d6e 25%,transparent 52%)
+  }
+}
+@media(orientation:landscape) and (max-height:350px){
+  #archive #verso{padding:.82em 1.21em}
+  #archive .posthead{margin-bottom:.5em}
+  #archive #postLetter{padding-right:.83em}
+  #archive #postLetter h3,#archive #postLetter .signed{font-size:1.19em;margin:.15em 0}
+  #archive #postLetter .signed{margin-top:.71em}
+  #archive #postLetter p{font-size:11px;line-height:1.23;margin:.27em 0}
+  #archive #postAddress{margin-left:.91em}
+}
+@media(orientation:landscape) and (max-height:296px){
+  #archive #verso{max-height:calc(98dvh - 5.9em);padding:.69em .99em}
+  #archive #postLetter p{font-size:10.75px;line-height:1.15;margin:.19em 0}
+  #archive #postAddress{font-size:.81em}
+}

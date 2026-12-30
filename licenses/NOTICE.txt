@@ -1,0 +1,240 @@
+归灯 · 雾岬港
+制作致谢和第三方许可
+
+从值班室窗上的雨，到渡船靠岸时绷紧的缆绳，许多细节来自真实的录音和实物采样。
+感谢将它们开放给大家的创作者。下列许可各自适用于所标明的作品或组件。
+
+
+一　图像、配乐与鲸息
+
+雾港远景 anchorage、风暴海天 squall、晨光海天 daybreak、潮汐照相簿 tidebook、
+铜版画 etching 和五幅值班簿插图 plate1 至 plate5 使用 OpenAI 图像生成工具辅助创作。
+外海和清晨的反射图 light-inlet、light-morning 分别从两幅海天远景加工而来。
+金属上的盐斑、擦痕与指纹纹理 etch-patina 由程序绘制。
+值班室配乐 dawn、外海配乐 passage、清晨配乐 morning 与鲸息音效 breath
+使用 OpenAI Sound 辅助创作。
+服务条款见 https://openai.com/policies/terms-of-use/ 和
+https://openai.com/policies/service-terms/
+这些作品不在下述 CC0 素材清单内。
+
+
+二　实物纹理、光照与三维模型
+
+下列 Poly Haven 资源采用 CC0 1.0。游戏对原始素材进行了贴图处理、光照预计算或模型简化。
+https://polyhaven.com/license
+https://creativecommons.org/publicdomain/zero/1.0/legalcode.en
+
+陈旧桌面　Wood Table Worn ／ Dimitrios Savva、Rico Cilliers
+  https://polyhaven.com/a/wood_table_worn
+木匣和栈桥　Wood Table 001 ／ Dimitrios Savva、Rico Cilliers
+  https://polyhaven.com/a/wood_table_001
+皮革表面　Brown Leather ／ Rob Tuytel
+  https://polyhaven.com/a/brown_leather
+铜件氧化与船体蚀斑　Rusty Metal 04 ／ Amal Kumar
+  https://polyhaven.com/a/rusty_metal_04
+室内反射光　Lighthouse Interior ／ Jenelle van Heerden
+  https://polyhaven.com/a/lighthouse_interior
+礁石及远近模型　Rock 09 ／ Jenelle van Heerden
+  https://polyhaven.com/a/rock_09
+海崖　Coastal Cliff 01 ／ Rob Tuytel、Rico Cilliers
+  https://polyhaven.com/a/coastal_cliff_01
+侧面航标　Lateral Sea Marker ／ James Ray Cock、Kuutti Siitonen
+  https://polyhaven.com/a/lateral_sea_marker
+海上浮标　Ocean Buoy ／ Mateusz Sadek
+  https://polyhaven.com/a/ocean_buoy
+
+
+三　环境录音与机械音效
+
+下列 Freesound 录音均标注 CC0 1.0。游戏使用了选段、滤波和循环衔接处理。
+每项列出用途、上传者、原作标题和原始页面。
+https://creativecommons.org/publicdomain/zero/1.0/legalcode.en
+
+值班室与机关　chronicle.mp3
+
+金属拉杆　timgormly ／ Metal Lever 1.aif
+  https://freesound.org/people/timgormly/sounds/151271/
+窗上雨声　silencyo ／ Silencyo_CC_Rain on Window_Reverberant room_Medium Perspective .aif
+  https://freesound.org/people/silencyo/sounds/81819/
+上弦棘爪　Kinoton ／ Analog Stopwatch Winding
+  https://freesound.org/people/Kinoton/sounds/353108/
+锁舌　BMacZero ／ SingleWind3.wav
+  https://freesound.org/people/BMacZero/sounds/96151/
+展开纸张　Breviceps ／ Unfold a map
+  https://freesound.org/people/Breviceps/sounds/447931/
+齿轮　Ted_Erski ／ Grinding Gears and Steady Clinking.wav
+  https://freesound.org/people/Ted_Erski/sounds/535021/
+钟摆　Duasun ／ Old clock tick-tock
+  https://freesound.org/people/Duasun/sounds/323626/
+雾笛　phonoflora ／ foghorn.WAV
+  https://freesound.org/people/phonoflora/sounds/500146/
+水拍船舷　kyles ／ water lake waves light gentle lap at boats on beach.flac
+  https://freesound.org/people/kyles/sounds/637945/
+远雷与雨　RutgerMuller ／ Distant Thunder and Rain from Half Open Window 1.aif
+  https://freesound.org/people/RutgerMuller/sounds/158692/
+
+外海与靠泊　shore.mp3
+
+碎浪与飞沫　TRP ／ Waves crashing on rocks spray CU storm at sea Irving Nature Park 190929.flac
+  https://freesound.org/people/TRP/sounds/574542/
+船舷拍水　borralbi ／ Sailboat, mic at the side of the boat
+  https://freesound.org/people/borralbi/sounds/371169/
+桅索风声　Pfannkuchn ／ Stronger wind at a marina, rattling at masts and rigging of the yachts.
+  https://freesound.org/people/Pfannkuchn/sounds/360633/
+系泊缆绳　Rmutt ／ Mooring Rope.wav
+  https://freesound.org/people/Rmutt/sounds/145721/
+锚链　suonidigenova ／ Boat_Chain_Creaking.wav
+  https://freesound.org/people/suonidigenova/sounds/55034/
+旗帜　GeorgeHopkins ／ flag.wav
+  https://freesound.org/people/GeorgeHopkins/sounds/448975/
+蒸汽机　derplayer ／ Running ship steam engine
+  https://freesound.org/people/derplayer/sounds/587171/
+车钟　Lewooz ／ Engine room (Engine Order telegraph or chadbourn).mp3
+  https://freesound.org/people/Lewooz/sounds/508821/
+
+
+四　实时渲染
+
+three.js r187（0.187.0）和随库提供的附加组件
+https://github.com/mrdoob/three.js/blob/r187/LICENSE
+
+The MIT License
+
+Copyright © 2010-2026 three.js authors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
+
+
+五　字体
+
+游戏使用经过裁字、改名和压缩的 WOFF2 字体。三个子集均按 SIL Open Font License 1.1
+发布。各自的版权声明列于下方，三者共用的完整许可条款附在本节末尾。
+https://openfontlicense.org/open-font-license-official-text/
+
+Harbour Title　题字 · Ma Shan Zheng
+Copyright 2018 The Ma Shan Zheng Project Authors (https://github.com/googlefonts/mashanzheng)
+Copyright 2018 The MaShanZheng Project Authors (https://github.com/googlefonts/mashanzheng)
+https://github.com/google/fonts/blob/main/ofl/mashanzheng/OFL.txt
+
+Harbour Song　正文 · Noto Serif SC
+Copyright 2012 Google Inc. All Rights Reserved.
+(c) 2017-2024 Adobe (http://www.adobe.com/).
+https://github.com/google/fonts/blob/main/ofl/notoserifsc/OFL.txt
+https://fontsource.org/fonts/noto-serif-sc
+
+Harbour Script　手记 · 霞鹜文楷
+Copyright 2021-2026 LXGW (https://github.com/lxgw/LxgwWenKai)
+Copyright 2020 The Klee Project Authors (https://github.com/fontworks-fonts/Klee)
+https://fontsource.org/fonts/lxgw-wenkai
+https://github.com/lxgw/LxgwWenKai/blob/main/OFL.txt
+
+上游字体的保留名称与额外许可
+Copyright 2021-2026 LXGW (https://github.com/lxgw/LxgwWenKai), with Reserved Font Name '霞鹜', '霞鶩', '落霞孤鹜', '落霞孤鶩' and 'LXGW'. [ADDITIONAL PERMISSION] The Reserved Font Names '霞鹜', '霞鶩', '落霞孤鹜', '落霞孤鶩' and 'LXGW' may continue to be used in Modified Versions recompiled from the Original Version, without modifications to the font source code; or in Modified Versions subsetted or converted to other formats (e.g., WOFF/WOFF2) solely for web font delivery, provided such Modified Versions are not made available as installable desktop fonts (e.g., on mainstream platforms like Google Fonts, or third-party non-commercial platforms recognized by the author @lxgw; other web font platforms please contact the author @lxgw for confirmation).
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+https://openfontlicense.org
+
+
+-----------------------------------------------------------
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded, 
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.

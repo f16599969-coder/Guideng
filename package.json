@@ -1,0 +1,20 @@
+{
+  "name": "guideng-last-ferry",
+  "version": "1.0.0",
+  "private": true,
+  "license": "SEE LICENSE IN LICENSE",
+  "repository": "github:f16599969-coder/Guideng",
+  "type": "module",
+  "description": "归灯 · 一部可以亲手上弦的海港故事",
+  "scripts": {
+    "build": "node tools/build.mjs",
+    "start": "node tools/server.mjs",
+    "test": "node qa/logic.mjs && node qa/pilotage.mjs && node qa/cameo.mjs && node qa/vigil.mjs && node qa/languages.mjs"
+  },
+  "dependencies": {
+    "three": "0.187.0"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2"
+  }
+}

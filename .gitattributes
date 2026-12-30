@@ -1,0 +1,5 @@
+* text=auto eol=lf
+/assets/** binary
+*.jpg binary
+*.png binary
+*.webp binary

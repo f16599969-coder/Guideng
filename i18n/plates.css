@@ -1,0 +1,64 @@
+/* Letter, plate captions and controls whose content changes with the voyage. */
+#postLetter #family { text-wrap:pretty }
+#postAddress #endorse { letter-spacing:.025em; line-height:1.24 }
+#recto #memoryCaption { gap:1em; letter-spacing:.015em; text-align:left; line-height:1.32 }
+#memoryCaption #printCode { text-align:right }
+#archive #postalNote { text-wrap:balance; line-height:1.36; letter-spacing:.01em }
+#pilotHud #photograph { letter-spacing:.01em }
+#viewStars em { white-space:normal; text-align:right; line-height:1.28 }
+#skyBook #skyIndex { letter-spacing:.025em; text-wrap:balance }
+#skyBook #skySeal { line-height:1.32; letter-spacing:.01em }
+#skyBook #skyTabs { gap:.41em }
+#skyBook #skyLower { flex-wrap:wrap; gap:.48em }
+#skyBook #skyLower button { padding-inline:.67em; letter-spacing:.01em }
+#rack #rackNote { font-style:italic; line-height:1.36; text-wrap:pretty }
+#rack #clips,#rack #supply { line-height:1.28; letter-spacing:.01em }
+#negatives .legend { flex-wrap:wrap; gap:.15em .38em }
+#negatives .legend b { letter-spacing:.025em; line-height:1.15 }
+#negatives .plateIndex,#negatives .grade { letter-spacing:0; line-height:1.24 }
+#negatives .grade { gap:.21em .44em; flex-wrap:wrap }
+#negative #inset { text-align:left }
+#negative #registration,#negative #printDate,#negative #printName,#negative #exposure { letter-spacing:.025em }
+#negative #printDate { white-space:nowrap }
+#negative #envelope { line-height:1.35; text-wrap:pretty }
+#negative #proofActions button { padding-inline:.94em; letter-spacing:.01em }
+#plateCam #fieldName,#plateCam #readiness { letter-spacing:.025em }
+#plateCam #filmTitle { white-space:normal; text-wrap:balance; width:41vw }
+#plateCam #filmNote { line-height:1.34; letter-spacing:0 }
+#plateCam #timeStrip button { letter-spacing:.01em; white-space:nowrap; padding-inline:.55em }
+@media (max-width:730px), (max-height:520px) {
+  #skyBook #skyTabs { flex:1; min-width:0 }
+  #skyBook #skyTabs button { white-space:normal; padding-inline:.43em; flex:auto }
+  #skyBook #skyLower button { font-size:.94em }
+  #negative #proofActions { gap:.44em; flex-wrap:wrap; justify-content:center }
+  #negative #proofActions button { font-size:12px; padding-inline:.7em }
+  #plateCam #filmTitle { font-size:.94em }
+  #negatives .legend b { font-size:1.21em }
+}
+@media (orientation:portrait) {
+  #postAddress #endorse { max-width:55% }
+  #negative #proofActions button { padding-inline:.78em }
+  #plateCam #filmTitle { width:89vw }
+  #plateCam #fieldName { max-width:none; letter-spacing:0 }
+}
+@media (max-width:530px) {
+  #skyBook #skyLower { flex-direction:column; align-items:stretch }
+  #skyBook #skyTabs { display:grid; grid-template-columns:1.15fr 1.1fr .8fr 1fr; gap:.18em }
+  #skyBook #skyTabs button { font-size:clamp(10px,2.95vw,12.5px); padding:.3em .17em; min-width:0; height:100% }
+  #skyBook #skyIndex { font-size:11px; line-height:1.14; text-align:center }
+  #skyBook #saveStar { margin:0 }
+  #rack footer:has(#salon:not([hidden])) #clips { display:none }
+  #negatives .grade { font-size:11px }
+  #plateCam #timeStrip button { padding-inline:.35em }
+}
+@media (orientation:landscape) and (max-width:570px) {
+  #negatives .legend b { font-size:1.05em }
+  #negatives .legend small { font-size:.79em }
+  #negative #proofActions button { padding-inline:.52em; font-size:11px }
+  #plateCam #filmTitle { width:32vw }
+  #plateCam #readiness { font-size:1em }
+}
+@media (orientation:landscape) and (max-height:380px) {
+  #skyBook #skyLower { flex-direction:row; flex-wrap:nowrap }
+  #skyBook #skyLower button { font-size:10.5px; padding-inline:.26em; white-space:normal; line-height:1.1 }
+}

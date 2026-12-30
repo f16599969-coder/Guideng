@@ -1,0 +1,42 @@
+<dialog id="rack" aria-labelledby="rackTitle">
+ <header><div><small>雾 岬 港　／　拾 柒 号</small><h2 id="rackTitle">潮汐照相簿</h2></div>
+ <button id="closeRack">收起</button></header>
+ <p id="rackNote"></p>
+ <div id="negatives"></div>
+ <footer><span id="clips"></span><button id="salon" hidden>自由摄影</button><button id="montage" hidden>印出三联照</button><small id="supply">玻璃底片　·　叁枚</small></footer>
+</dialog>
+<section id="plateCam" aria-label="海岸取景器">
+ <div id="groundGlass"><i></i><i></i><i></i><i></i><b></b></div>
+ <header><button id="sheets">照相簿</button><span id="fieldName"></span><button id="clearFrame" title="点画面恢复　F" hidden>清屏</button></header>
+ <div id="meter">
+  <div id="meters"><button id="wider" title="拉远" aria-label="拉远镜头">−</button><button id="normal" title="机位归正"></button><button id="closer" aria-label="拉近镜头" title="拉近">＋</button></div>
+  <button id="secondLook">重看此段</button>
+ </div>
+ <div id="filmTitle">
+   <div id="readiness"></div>
+   <div id="filmBrief"></div>
+   <div id="footage"><i></i></div>
+ </div>
+ <div id="filmNote"></div>
+ <button id="expose" aria-label="按下快门" title="快门　空格"><b></b><span>快 门</span></button>
+ <div id="timeStrip" hidden>
+   <div><button id="filmRun">播放</button><button id="filmPlace" title="切换机位"></button><button id="filmHour" title="切换天光"></button><span id="filmCode"></span></div>
+   <input id="filmSlider" type="range" min="0" max="19" step="0.01" value="0" aria-label="拖动时间轴取景">
+ </div>
+ <div id="shutters"></div>
+</section>
+<dialog id="negative" aria-label="底片显影">
+ <header><span id="registration"></span><button id="backNegative">照相簿</button></header>
+ <div id="lamina"><img alt="刚刚拍下的海上底片" id="printOut"><div id="inset"><b id="printName"></b><span id="printDate"></span></div></div>
+ <footer><div><small id="exposure"></small><p id="envelope"></p></div>
+   <div id="proofActions"><button id="processInk" hidden>蓝晒</button><button id="exportShot">保存</button><button id="retake">重拍</button><button id="turnSheet">下一张</button></div>
+ </footer>
+</dialog>
+
+<dialog id="etchOffer" aria-labelledby="offerTitle">
+ <div class="overline">雾 岬 港　·　暗 房</div>
+ <h2 id="offerTitle">蓝晒三联照</h2>
+ <p>完整观看一条激励视频广告，可在此设备解锁蓝晒冲印。中途关闭不解锁。清除本地数据后需重新解锁。</p>
+ <div id="etchState" role="status"></div>
+ <div id="offerActions"><button id="leaveInk">不用了</button><button id="agreeInk">观看视频广告</button></div>
+</dialog>
